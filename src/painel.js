@@ -15,5 +15,5 @@ OBR.onReady(async () => {
   document.getElementById("dica").textContent = souGM
     ? "Toque para abrir só para você. “Mostrar” abre para todos na sala."
     : "Toque numa página para abrir.";
-  lista(el, document.getElementById("busca"), paginas, souGM, (p, a) => abrir(p, a), extra);
+  lista(el, document.getElementById("busca"), paginas, souGM, async (p, a) => { await abrir(p, a); OBR.action.close(); }, extra);
 });
