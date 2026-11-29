@@ -19,7 +19,12 @@ export async function catalogo() {
 export async function abrir(pagina, ancora) {
   const q = new URLSearchParams({ p: pagina });
   if (ancora) q.set("a", ancora);
-  await OBR.modal.open({ id: VISOR, url: url(`visor.html?${q}`), width: 1180, height: 860 });
+  let w = 1180, h = 860;
+  try {
+    const [vw, vh] = await Promise.all([OBR.viewport.getWidth(), OBR.viewport.getHeight()]);
+    w = Math.min(w, Math.floor(vw * 0.94)); h = Math.min(h, Math.floor(vh * 0.92));
+  } catch (e) {}
+  await OBR.modal.open({ id: VISOR, url: url(`visor.html?${q}`), width: w, height: h });
 }
 
 export async function mostrarATodos(pagina, ancora) {
