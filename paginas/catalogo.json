@@ -1,0 +1,145 @@
+{
+ "paginas": [
+  {
+   "id": "mercado-vectora",
+   "titulo": "Mercado de Vectora",
+   "grupo": "Vectora",
+   "arquivo": "paginas/mercado-vectora.html",
+   "publico": true,
+   "ancoras": [
+    {
+     "id": "loja-1-1",
+     "titulo": "1.1 Voo de Balão"
+    },
+    {
+     "id": "loja-1-2",
+     "titulo": "1.2 Guilda dos Guias Urbanos"
+    },
+    {
+     "id": "loja-2-1",
+     "titulo": "2.1 Aromas Arcanos"
+    },
+    {
+     "id": "loja-2-2",
+     "titulo": "2.2 Bazar de Nimb"
+    },
+    {
+     "id": "loja-2-3",
+     "titulo": "2.3 O Braço de Ferro"
+    },
+    {
+     "id": "loja-2-4",
+     "titulo": "2.4 Indumentárias Tpish"
+    },
+    {
+     "id": "loja-2-5",
+     "titulo": "2.5 A Mochila do Mundo"
+    },
+    {
+     "id": "loja-3-1",
+     "titulo": "3.1 Reinos dos Deuses"
+    },
+    {
+     "id": "loja-4-1",
+     "titulo": "4.1 O Alaúde Alado"
+    },
+    {
+     "id": "loja-4-2",
+     "titulo": "4.2 Ateliê de Zentura"
+    },
+    {
+     "id": "loja-4-3",
+     "titulo": "4.3 Teatro das Máscaras"
+    },
+    {
+     "id": "loja-4-4",
+     "titulo": "4.4 Biblioteca das Respostas"
+    },
+    {
+     "id": "loja-4-5",
+     "titulo": "4.5 Dança de Marah"
+    },
+    {
+     "id": "loja-5-1",
+     "titulo": "5.1 Guichês de Audiência"
+    },
+    {
+     "id": "loja-6-1",
+     "titulo": "6.1 Circo da Verdade"
+    },
+    {
+     "id": "loja-6-2",
+     "titulo": "6.2 Escudo & Honra"
+    },
+    {
+     "id": "loja-6-3",
+     "titulo": "6.3 Forja de Keenn"
+    },
+    {
+     "id": "loja-6-4",
+     "titulo": "6.4 A Lâmina Celeste"
+    },
+    {
+     "id": "loja-7-1",
+     "titulo": "7.1 A Cabana Sussurrante"
+    },
+    {
+     "id": "loja-7-2",
+     "titulo": "7.2 O Empório das Garras"
+    },
+    {
+     "id": "loja-7-3",
+     "titulo": "7.3 Grêmio dos Médicos Monstros"
+    },
+    {
+     "id": "loja-7-4",
+     "titulo": "7.4 A Guilhotina"
+    },
+    {
+     "id": "loja-8-1",
+     "titulo": "8.1 A Ampulheta do Impossível"
+    },
+    {
+     "id": "loja-8-2",
+     "titulo": "8.2 Caldeirão do Caos"
+    },
+    {
+     "id": "loja-8-3",
+     "titulo": "8.3 O Olho que Tudo Vê"
+    },
+    {
+     "id": "loja-8-4",
+     "titulo": "8.4 A Porta Errante"
+    },
+    {
+     "id": "loja-8-5",
+     "titulo": "8.5 O Salão Etéreo"
+    },
+    {
+     "id": "loja-9-1",
+     "titulo": "9.1 Palácio do Conselho"
+    },
+    {
+     "id": "loja-9-2",
+     "titulo": "9.2 Quartel da Milícia"
+    },
+    {
+     "id": "loja-10-1",
+     "titulo": "10.1 O Coração de Bronze"
+    },
+    {
+     "id": "loja-10-2",
+     "titulo": "10.2 Laboratório Três Explosões"
+    },
+    {
+     "id": "loja-10-3",
+     "titulo": "10.3 Oficina Autoforja"
+    },
+    {
+     "id": "loja-10-4",
+     "titulo": "10.4 Vapor & Café"
+    }
+   ]
+  }
+ ]
+}
