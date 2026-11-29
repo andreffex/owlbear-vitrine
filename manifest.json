@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "manifest_version": 1,
   "author": "andreffex",
-  "description": "Abre páginas HTML (lojas, handouts, fichas) dentro do Owlbear. O mestre vincula páginas a itens do mapa e pode mostrá-las para todos.",
+  "description": "Abre páginas HTML (lojas, handouts, fichas) no Owlbear e mostra aos jogadores.",
   "icon": "icon.svg",
   "background_url": "background.html",
   "action": {
